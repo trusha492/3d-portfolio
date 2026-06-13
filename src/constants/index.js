@@ -89,27 +89,34 @@ export const projects = [
         theme: 'btn-back-red',
         name: 'AI based Gym Trainer',
         description: 'An intelligent fitness platform that uses computer vision to track user workouts, analyze posture in real-time, and provide instant audio-visual feedback to correct exercise form and prevent injuries',
-        link: 'https://github.com/trusha492/ai-gym-trainer.git',
+        techStack: ["React", "Python", "AI", "Fast API", "MySQL"],
+        sourceCode: 'https://github.com/trusha492/ai-gym-trainer.git',
+        link: 'ai-gym-trainer-ecru.vercel.app'
     },
     {
         iconUrl: threads,
         theme: 'btn-back-green',
         name: 'AI based Code Review System',
         description: 'An automated development tool that integrates with repository pipelines to scan source code for syntax errors, security vulnerabilities, and code style deviations while suggesting optimal refactoring solutions',
-        link: 'https://github.com/trusha492/Code-Review-System.git',
+        techStack: ["React", "Python", "Fast API", "MySQL", "NLP", "CodeLlama"],
+        sourceCode: 'https://github.com/trusha492/AI_Code_Review_System.git',
+        link: 'ai-code-review-system-iota.vercel.app'
     },
     {
         iconUrl: car,
         theme: 'btn-back-blue',
         name: 'Human Stress Detection',
         description: 'A machine learning system that analyzes physiological data, facial expressions, or voice modulation to accurately measure human psychological strain and provide timely relaxation insights',
-        link: 'https://github.com/trusha492/Stress_Detection.git',
+        techStack: ["Python", "OpenCV"],
+        sourceCode: 'https://github.com/trusha492/Stress_Detection.git',
     },
     {
         iconUrl: snapgram,
         theme: 'btn-back-pink',
         name: 'Coffee Website',
         description: 'A responsive, visually elegant e-commerce landing page featuring an interactive menu, online bean ordering integration, and local cafe shop location routing for seamless user browsing',
+        techStack: ["HTML", "CSS", "JavaScript"],
+        sourceCode: 'https://github.com/trusha492/Coffee-Website.git',
         link: 'https://coffee-website-iota-lilac.vercel.app/',
     }
 ];
